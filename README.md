@@ -10,7 +10,6 @@ Source code is not hosted here.
 
 | ツール / Tool | 内容 / Description | 対応 / Requirements |
 | --- | --- | --- |
-| NC_SmartScreenShot | シーケンスマーカーの位置のフレームを PNG（8/16bit）・JPEG で一括書き出しする Premiere Pro プラグイン<br>A Premiere Pro plugin that exports the frames at your sequence markers as PNG (8/16-bit) or JPEG in one go | Premiere Pro 2025 (25.6+) – 2027 / Windows・macOS |
 | NC_AudioAnalyzer | DAW のマスターに挿して、いま鳴っている音を一画面で見るアナライザー（VST3 プラグイン＋スタンドアロン版）<br>An all-in-one analyzer for your DAW's master that shows what is playing right now on one screen (VST3 plug-in + standalone) | Windows 10 / 11 (64-bit)・VST3 DAW |
 
 ## インストール / Install
