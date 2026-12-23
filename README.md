@@ -15,6 +15,7 @@ Source code is not hosted here.
 | NC_MarkerCut_PreComp | マーカーの位置でコンポを区切り、区間ごとの CUT コンポ（CUT_01, CUT_02 …）を一度に作る After Effects スクリプト<br>An After Effects script that splits a comp at its markers and creates a CUT comp (CUT_01, CUT_02 …) for each section in one go | After Effects 2026 – 2027 / Windows（日本語版で確認済み / tested on the Japanese version） |
 | NC_SmartPrecomp | 選んだレイヤーを前後に余白を付けてプリコンポーズし、IN / OUT のマーカーを付ける After Effects スクリプト<br>An After Effects script that precomposes the selected layers with handles before and after, and adds IN / OUT markers | After Effects 2026 – 2027 / Windows（日本語版で確認済み / tested on the Japanese version） |
 | NC_ColorPalette | 色をグループごとに登録しておき、選んだレイヤー（シェイプ・テキスト・平面）の色をワンクリックで変える After Effects のパネル<br>An After Effects panel that keeps your colors in groups and changes the color of the selected layers (shape, text, solid) with one click | After Effects 2026 – 2027 / Windows（日本語版で確認済み / tested on the Japanese version） |
+| NC_CameraCuts | Unreal Engine のカメラカットを CSV に書き出し、After Effects でレンダー映像をカットごとに分けて、カメラ別にプリコンポーズする 2 本組のスクリプト<br>A pair of scripts that exports Unreal Engine camera cuts to CSV, then splits the rendered footage at those cuts in After Effects and precomposes it per camera | Unreal Engine 5.1+（5.8.4 で確認済み / tested on 5.8.4）・After Effects 2026 – 2027 / Windows（日本語版で確認済み / tested on the Japanese version） |
 
 ## インストール / Install
 
@@ -32,14 +33,19 @@ Source code is not hosted here.
 2. 「Windows によって PC が保護されました」と出たら「詳細情報」→「実行」
    If Windows shows "Windows protected your PC", click "More info" → "Run anyway"
 
-**After Effects スクリプト（`.zip` の中の `.jsx`） / After Effects scripts (`.jsx` in a `.zip`)**
+**After Effects スクリプト（`.zip` の中の `.jsx`・`.jsxbin`） / After Effects scripts (`.jsx` or `.jsxbin` in a `.zip`)**
 
 1. Release から `.zip` をダウンロードして展開
    Download the `.zip` from Releases and unzip it
-2. After Effects の「ファイル → スクリプト → スクリプトファイルを実行」で `.jsx` を選ぶ（After Effects の `Scripts` フォルダに置くと「ファイル → スクリプト」に並ぶ）
-   Run the `.jsx` from File → Scripts → Run Script File in After Effects (put it in the After Effects `Scripts` folder to list it under File → Scripts)
+2. After Effects の「ファイル → スクリプト → スクリプトファイルを実行」で `.jsx`（または `.jsxbin`）を選ぶ（After Effects の `Scripts` フォルダに置くと「ファイル → スクリプト」に並ぶ）
+   Run the `.jsx` (or `.jsxbin`) from File → Scripts → Run Script File in After Effects (put it in the After Effects `Scripts` folder to list it under File → Scripts)
 3. パネルのスクリプト（NC_ColorPalette）は `Scripts\ScriptUI Panels` フォルダに置いて再起動すると、「ウィンドウ」メニューから開ける
    Put panel scripts (NC_ColorPalette) in the `Scripts\ScriptUI Panels` folder and restart to open them from the Window menu
+
+**NC_CameraCuts の Unreal Engine 用スクリプト（`.py`） / Unreal Engine script in NC_CameraCuts (`.py`)**
+
+1. 必要なプラグインと手順は、`.zip` の中の `README.md` を見る
+   See `README.md` in the `.zip` for the required plugins and steps
 
 ## 利用規約 / Terms of Use
 
